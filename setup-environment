@@ -27,3 +27,4 @@ fi
 if [ "${T2_WITHOUT_WEBCONFIG}" = "y" ]; then
     echo "DISTRO_FEATURES += \"t2_without_webconfig\"" >> conf/local.conf
 fi
+
